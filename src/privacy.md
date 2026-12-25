@@ -8,7 +8,7 @@ title: Privacy Policy
 
 **What changed on 2026-12-25:** the app now sends usage data and crash
 reports through Google Firebase. Before, it sent none. Section 2.4 says what
-is sent, why, and how to switch it off.
+is sent, why, and where you have a choice.
 
 Trap & Run ("the app") is an independent two-player strategy board game for
 Android and iOS; "we" and "us" means its developer. This policy explains what
@@ -23,7 +23,8 @@ Contact: **[support email]**
   no account. Your settings and statistics stay on your device.
 - The app sends **usage data and crash reports** through Google Firebase, so
   we can improve the game. In the EU/EEA, the UK and Switzerland it asks you
-  first. You can switch this off in Settings at any time.
+  first, and you can switch it off in Settings at any time. Elsewhere it is
+  part of using the app.
 - Playing **online** creates a game account. We then store what the game
   needs to work: your display name, country flag, chosen picture and pet,
   your games and results, rating, friends and coins.
@@ -85,7 +86,7 @@ The app also asks our server whether a newer version is out.
 
 ### 2.4 Usage data and crash reports
 
-If usage data is on, the app sends the following to **Google Firebase**
+The app sends the following to **Google Firebase**
 (Google Analytics for Firebase and Firebase Crashlytics):
 
 | Data | Why |
@@ -99,10 +100,13 @@ We do not send Google your name, account ID, friend code or advertising ID,
 and we do not use this data for advertising.
 
 In the EU/EEA, the UK and Switzerland, and where the app cannot tell the
-country, it asks you first and sends none of this unless you agree.
-Everywhere, you can switch it off under Settings → "Share usage and crash
+country, it asks you first and sends none of this unless you agree. You can
+change your mind at any time under Settings → "Share usage and crash
 reports". Switching it off also deletes the analytics identifier and any
 unsent reports from your phone.
+
+Everywhere else, the app always sends this data and has no setting to turn
+it off. Uninstalling the app stops it.
 
 ## 3. Who can see what
 
