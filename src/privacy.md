@@ -4,7 +4,11 @@ title: Privacy Policy
 
 # Privacy Policy — Trap & Run
 
-**Last updated: 2026-10-25**
+**Last updated: 2026-12-25**
+
+**What changed on 2026-12-25:** the app now sends usage data and crash
+reports through Google Firebase. Before, it sent none. Section 2.4 says what
+is sent, why, and how to switch it off.
 
 Trap & Run ("the app") is an independent two-player strategy board game for
 Android and iOS; "we" and "us" means its developer. This policy explains what
@@ -15,23 +19,25 @@ Contact: **[support email]**
 
 ## 1. The short version
 
-- Playing **offline** (against the bot, or Pass & Play on one phone) sends
-  nothing to us. Your settings and statistics stay on your device.
+- Playing **offline** (against the bot, or Pass & Play on one phone) needs
+  no account. Your settings and statistics stay on your device.
+- The app sends **usage data and crash reports** through Google Firebase, so
+  we can improve the game. In the EU/EEA, the UK and Switzerland it asks you
+  first. You can switch this off in Settings at any time.
 - Playing **online** creates a game account. We then store what the game
   needs to work: your display name, country flag, chosen picture and pet,
   your games and results, rating, friends and coins.
-- We **do not** collect your location, contacts, photos, advertising ID or
-  device identifiers, and the app contains **no ads, no analytics SDK and
-  no in-app purchases**.
-- We **do not sell or share** your data with anyone. It is stored for us by
-  Supabase, our hosting provider.
+- We **do not** collect your precise location, contacts, photos or
+  advertising ID, and the app contains **no ads and no in-app purchases**.
+- We **do not sell** your data. It is stored and processed for us by
+  Supabase (the game) and Google Firebase (usage data and crash reports).
 - You can **delete your account in the app** at any time (Profile → Delete
   account), or by emailing us.
 - The app is for players aged **13 and over**.
 
 ## 2. What we store, and why
 
-### 2.1 Offline play (nothing leaves your device)
+### 2.1 Offline play (no account)
 
 The bot, Pass & Play, the tutorial and your settings work without an
 account and without an internet connection. The app keeps the following on
@@ -73,8 +79,30 @@ name and codes you enter.
 Like any internet service, our hosting provider's servers see your IP
 address and basic request details when the app talks to them, and keep
 standard server logs for a short time for security and troubleshooting. We
-do not use this data to identify or profile you, and the app sends no crash
-reports or usage analytics to us or to anyone else.
+do not use this data to identify or profile you.
+
+The app also asks our server whether a newer version is out.
+
+### 2.4 Usage data and crash reports
+
+If usage data is on, the app sends the following to **Google Firebase**
+(Google Analytics for Firebase and Firebase Crashlytics):
+
+| Data | Why |
+|---|---|
+| How the app is used: screens opened, games started and finished with their mode, length and result, tutorial steps, waiting times online, coins earned and spent, reactions and preset messages chosen, settings changed (never your name or country) | To see what works, what is confusing and what to improve |
+| Crashes and errors, with the state of the app at that moment | To find and fix problems |
+| Phone model, system and app version, language, and the approximate country or city Google works out from your IP address | To know which phones and places a problem affects |
+| Random identifiers Firebase creates for this installation | To count players without knowing who they are |
+
+We do not send Google your name, account ID, friend code or advertising ID,
+and we do not use this data for advertising.
+
+In the EU/EEA, the UK and Switzerland, and where the app cannot tell the
+country, it asks you first and sends none of this unless you agree.
+Everywhere, you can switch it off under Settings → "Share usage and crash
+reports". Switching it off also deletes the analytics identifier and any
+unsent reports from your phone.
 
 ## 3. Who can see what
 
@@ -83,11 +111,11 @@ reports or usage analytics to us or to anyone else.
   moves and reactions during a game.
 - **Your friends** additionally see whether you are online.
 - **Nobody else.** We do not sell, rent or share personal data with third
-  parties for their own purposes, and there are no advertising or analytics
-  partners.
+  parties for their own purposes, and there are no advertising partners.
 - **Service providers.** Our backend (database, authentication and realtime
   connections) runs on **Supabase**, which processes data on our behalf and
-  under our instructions. Sign-in uses **Google Play Games Services** on
+  under our instructions. Usage data and crash reports are processed for us
+  by **Google Firebase** (section 2.4). Sign-in uses **Google Play Games Services** on
   Android and **Game Center** on iOS; when you sign in, Google's or Apple's
   own privacy policy applies to what those services do.
 - **Legal requests.** We would disclose data only if required by law.
@@ -100,6 +128,8 @@ reports or usage analytics to us or to anyone else.
   progress is counted as a loss for you. Finished games are kept so that
   your opponents' records and rating history stay correct, but your seat in
   them is emptied: no name, ID or picture of yours remains attached.
+- Usage data is kept for up to 14 months and crash reports for 90 days.
+  They are not linked to your account.
 - Server logs at our hosting provider are kept for a short, fixed period and
   then discarded.
 
@@ -121,7 +151,9 @@ discriminate against anyone for exercising these rights.
 **Legal basis (EU/EEA and UK).** We process account data because it is
 necessary to provide the game you asked for (performance of a contract),
 and we check sign-in proofs and enforce the rules because we have a
-legitimate interest in keeping the game fair and secure. Choosing a country
+legitimate interest in keeping the game fair and secure. Usage data and
+crash reports are based on your consent, which you withdraw in Settings.
+Choosing a country
 flag is optional and based on your consent, which you withdraw by choosing
 "Don't show".
 
@@ -144,6 +176,8 @@ are verified on the server before an account is linked.
 Our servers are hosted by Supabase in **Singapore** (AWS ap-southeast-1).
 If you play from another country, your data is transferred there to run the
 game. Supabase provides standard contractual safeguards for such transfers.
+Usage data and crash reports are processed by Google, including in the
+United States, under Google's own safeguards for such transfers.
 
 ## 9. Changes to this policy
 
